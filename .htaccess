@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(config\.php|config\.local\.php(\.example)?|.*\.sql|Dockerfile|docker-compose\.yml|README\.md)$">
+  Require all denied
+</FilesMatch>

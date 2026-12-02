@@ -1,0 +1,7 @@
+<?php
+// Salin menjadi config.local.php (sudah di-.gitignore) lalu isi sesuai server Anda.
+define('DB_HOST','localhost');
+define('DB_NAME','fuzion');     // di hosting: nama lengkap dari panel, mis. u123_fuzion
+define('DB_USER','root');
+define('DB_PASS','');
+define('ALLOW_INSTALL',true);   // ubah ke false setelah install.php dijalankan
